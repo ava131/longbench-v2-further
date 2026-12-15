@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""校验 tvassistant/origin/64k 下的独立 64k 对话（162 条）。"""
-import json, glob, re, os, sys
+"""校验 tvassistant/origin/64k/dialogues.json（162 条独立 64k 对话）。"""
+import json, re, os, sys
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 TOPICS = os.path.join(os.path.dirname(os.path.dirname(BASE)), 'topics.json')
@@ -9,13 +9,12 @@ def norm(s):
     return re.sub(r'\s+', '', s).lower()
 
 def main():
-    files = sorted(glob.glob(os.path.join(BASE, 'dialogues', '*.json')))
+    rows = json.load(open(os.path.join(BASE, 'dialogues.json'), encoding='utf-8'))
     topics = json.load(open(TOPICS, encoding='utf-8'))
     queries = {q for v in topics.values() for q in v['user']}
     bad_first = bad_alt = bad_tandem = bad_tokens = bad_role = 0
     seen = set(); dup = 0; toks = []
-    for f in files:
-        d = json.load(open(f, encoding='utf-8'))
+    for d in rows:
         t = d['turns']; toks.append(d['tokens'])
         if not t or t[0]['role'] != 'user' or t[-1]['role'] != 'assistant':
             bad_role += 1
@@ -33,10 +32,10 @@ def main():
         if h in seen:
             dup += 1
         seen.add(h)
-    print(f'files={len(files)} unique={len(seen)} dup={dup}')
+    print(f'rows={len(rows)} unique={len(seen)} dup={dup}')
     print(f'bad_first={bad_first} bad_alt={bad_alt} bad_tandem={bad_tandem} bad_role={bad_role} bad_tokens={bad_tokens}')
     print(f'tokens min={min(toks)} median={sorted(toks)[len(toks)//2]} max={max(toks)}')
-    ok = (len(files) == 162 and dup == 0 and bad_first == 0 and bad_alt == 0
+    ok = (len(rows) == 162 and dup == 0 and bad_first == 0 and bad_alt == 0
           and bad_tandem == 0 and bad_role == 0 and bad_tokens == 0)
     print('OK' if ok else 'FAILED')
     return 0 if ok else 1
