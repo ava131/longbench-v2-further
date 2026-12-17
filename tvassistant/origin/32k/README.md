@@ -1,14 +1,18 @@
-# TV Assistant 独立 32k 对话（gsm8k 格式，162 条）
+# TV Assistant 独立 32k 对话（162 条）
 
-由 `tvassistant/origin/64k/dialogues.json` 按比例截断到约 32k（JSON turns 口径 32,768 tokens），再回退到 assistant 结尾。
+由同一批 162 条独立对话按 **JSON turns 口径**截到 ≤32,768 tokens（Qwen tokenizer），保留完整轮次并以 assistant 结尾。
+
+| 文件 | 内容 |
+|---|---|
+| `gsm8k.jsonl` | 162 行：`{"question": "<turns 字符串>", "answer": ""}` |
+| `dialogues.json` | 162 条 `{"id","query","tokens","json_tokens","turns"}` |
+| `index.jsonl` | 索引（id、query、tokens、json_tokens、num_turns） |
+| `verify.py` | 校验脚本 |
 
 | 项 | 值 |
 |---|---:|
 | 条数 | 162 |
-| 来源 | 162 条独立 64k 对话 |
 | JSON turns token | 32,454 – 32,768（中位 32,745） |
-| 格式 | `{"question": "<turns 字符串>", "answer": ""}` |
 
-- 每条 question 是 `[{"content":...,"role":...}]` 的字符串；
 - 首句严格对齐 issue query；
 - 以 user 开头、assistant 结尾，无连续同角色、无紧挨重复。
