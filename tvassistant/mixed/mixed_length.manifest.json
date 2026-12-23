@@ -1,0 +1,402 @@
+[
+ {
+  "index": 0,
+  "id": "66efa466821e116aacb23219",
+  "bucket": "2k",
+  "target_tokens": 2048,
+  "context_tokens": 2048,
+  "source_tokens": 58372
+ },
+ {
+  "index": 1,
+  "id": "66faa8efbb02136c067c7357",
+  "bucket": "2k",
+  "target_tokens": 2048,
+  "context_tokens": 2048,
+  "source_tokens": 71459
+ },
+ {
+  "index": 2,
+  "id": "66ed3148821e116aacb1f2ce",
+  "bucket": "2k",
+  "target_tokens": 2048,
+  "context_tokens": 2048,
+  "source_tokens": 46716
+ },
+ {
+  "index": 3,
+  "id": "66ec0874821e116aacb194a4",
+  "bucket": "2k",
+  "target_tokens": 2048,
+  "context_tokens": 2048,
+  "source_tokens": 44872
+ },
+ {
+  "index": 4,
+  "id": "66fbe00fbb02136c067c84c8",
+  "bucket": "2k",
+  "target_tokens": 2048,
+  "context_tokens": 2048,
+  "source_tokens": 60031
+ },
+ {
+  "index": 5,
+  "id": "66fc05b6bb02136c067c88e4",
+  "bucket": "2k",
+  "target_tokens": 2048,
+  "context_tokens": 2048,
+  "source_tokens": 74486
+ },
+ {
+  "index": 6,
+  "id": "66ebf9bf5a08c7b9b35e1f85",
+  "bucket": "2k",
+  "target_tokens": 2048,
+  "context_tokens": 2048,
+  "source_tokens": 53554
+ },
+ {
+  "index": 7,
+  "id": "66ee4287821e116aacb21258",
+  "bucket": "2k",
+  "target_tokens": 2048,
+  "context_tokens": 2048,
+  "source_tokens": 40801
+ },
+ {
+  "index": 8,
+  "id": "67062a63bb02136c067cf5ac",
+  "bucket": "2k",
+  "target_tokens": 2048,
+  "context_tokens": 2048,
+  "source_tokens": 58154
+ },
+ {
+  "index": 9,
+  "id": "66f7aa19bb02136c067c327e",
+  "bucket": "2k",
+  "target_tokens": 2048,
+  "context_tokens": 2048,
+  "source_tokens": 43082
+ },
+ {
+  "index": 10,
+  "id": "66f8c783bb02136c067c44b8",
+  "bucket": "4k",
+  "target_tokens": 4096,
+  "context_tokens": 4096,
+  "source_tokens": 75544
+ },
+ {
+  "index": 11,
+  "id": "6703a0ecbb02136c067cd11b",
+  "bucket": "4k",
+  "target_tokens": 4096,
+  "context_tokens": 4096,
+  "source_tokens": 75666
+ },
+ {
+  "index": 12,
+  "id": "66f67c1bbb02136c067c21b9",
+  "bucket": "4k",
+  "target_tokens": 4096,
+  "context_tokens": 4096,
+  "source_tokens": 41397
+ },
+ {
+  "index": 13,
+  "id": "66f3de02821e116aacb2f73b",
+  "bucket": "4k",
+  "target_tokens": 4096,
+  "context_tokens": 4096,
+  "source_tokens": 62107
+ },
+ {
+  "index": 14,
+  "id": "66f3ad93821e116aacb2e29f",
+  "bucket": "4k",
+  "target_tokens": 4096,
+  "context_tokens": 4096,
+  "source_tokens": 33382
+ },
+ {
+  "index": 15,
+  "id": "671b2b57bb02136c067d508b",
+  "bucket": "4k",
+  "target_tokens": 4096,
+  "context_tokens": 4096,
+  "source_tokens": 45034
+ },
+ {
+  "index": 16,
+  "id": "66f4cd2c821e116aacb316ef",
+  "bucket": "4k",
+  "target_tokens": 4096,
+  "context_tokens": 4096,
+  "source_tokens": 75465
+ },
+ {
+  "index": 17,
+  "id": "670fb813bb02136c067d2bec",
+  "bucket": "4k",
+  "target_tokens": 4096,
+  "context_tokens": 4096,
+  "source_tokens": 77934
+ },
+ {
+  "index": 18,
+  "id": "66f52926821e116aacb32b5e",
+  "bucket": "4k",
+  "target_tokens": 4096,
+  "context_tokens": 4096,
+  "source_tokens": 34214
+ },
+ {
+  "index": 19,
+  "id": "671b3d1bbb02136c067d5283",
+  "bucket": "4k",
+  "target_tokens": 4096,
+  "context_tokens": 4096,
+  "source_tokens": 33704
+ },
+ {
+  "index": 20,
+  "id": "66ecf139821e116aacb1e0e1",
+  "bucket": "8k",
+  "target_tokens": 8192,
+  "context_tokens": 8192,
+  "source_tokens": 55951
+ },
+ {
+  "index": 21,
+  "id": "66eecc45821e116aacb225c3",
+  "bucket": "8k",
+  "target_tokens": 8192,
+  "context_tokens": 8192,
+  "source_tokens": 45771
+ },
+ {
+  "index": 22,
+  "id": "66ecfe1e821e116aacb1e41c",
+  "bucket": "8k",
+  "target_tokens": 8192,
+  "context_tokens": 8192,
+  "source_tokens": 69932
+ },
+ {
+  "index": 23,
+  "id": "671b170cbb02136c067d4f4a",
+  "bucket": "8k",
+  "target_tokens": 8192,
+  "context_tokens": 8192,
+  "source_tokens": 68642
+ },
+ {
+  "index": 24,
+  "id": "66ef1a4d821e116aacb229d5",
+  "bucket": "8k",
+  "target_tokens": 8192,
+  "context_tokens": 8192,
+  "source_tokens": 77751
+ },
+ {
+  "index": 25,
+  "id": "66ec0c4c821e116aacb1994a",
+  "bucket": "8k",
+  "target_tokens": 8192,
+  "context_tokens": 8192,
+  "source_tokens": 68604
+ },
+ {
+  "index": 26,
+  "id": "66ebdadd5a08c7b9b35e0e5b",
+  "bucket": "8k",
+  "target_tokens": 8192,
+  "context_tokens": 8192,
+  "source_tokens": 37384
+ },
+ {
+  "index": 27,
+  "id": "66f7a96cbb02136c067c3255",
+  "bucket": "8k",
+  "target_tokens": 8192,
+  "context_tokens": 8192,
+  "source_tokens": 46869
+ },
+ {
+  "index": 28,
+  "id": "671b3cabbb02136c067d5252",
+  "bucket": "8k",
+  "target_tokens": 8192,
+  "context_tokens": 8192,
+  "source_tokens": 46875
+ },
+ {
+  "index": 29,
+  "id": "66f3cfa5821e116aacb2f096",
+  "bucket": "8k",
+  "target_tokens": 8192,
+  "context_tokens": 8192,
+  "source_tokens": 66166
+ },
+ {
+  "index": 30,
+  "id": "671b2c05bb02136c067d50c8",
+  "bucket": "16k",
+  "target_tokens": 16384,
+  "context_tokens": 16384,
+  "source_tokens": 45006
+ },
+ {
+  "index": 31,
+  "id": "670493d4bb02136c067cdcd9",
+  "bucket": "16k",
+  "target_tokens": 16384,
+  "context_tokens": 16384,
+  "source_tokens": 41893
+ },
+ {
+  "index": 32,
+  "id": "66ec5af0821e116aacb1ce41",
+  "bucket": "16k",
+  "target_tokens": 16384,
+  "context_tokens": 16384,
+  "source_tokens": 40759
+ },
+ {
+  "index": 33,
+  "id": "66ec1aef821e116aacb1aa1a",
+  "bucket": "16k",
+  "target_tokens": 16384,
+  "context_tokens": 16384,
+  "source_tokens": 63782
+ },
+ {
+  "index": 34,
+  "id": "66fe81dcbb02136c067ca2de",
+  "bucket": "16k",
+  "target_tokens": 16384,
+  "context_tokens": 16384,
+  "source_tokens": 55874
+ },
+ {
+  "index": 35,
+  "id": "66ec7ba6821e116aacb1d114",
+  "bucket": "16k",
+  "target_tokens": 16384,
+  "context_tokens": 16384,
+  "source_tokens": 38756
+ },
+ {
+  "index": 36,
+  "id": "671b2c67bb02136c067d50f7",
+  "bucket": "16k",
+  "target_tokens": 16384,
+  "context_tokens": 16384,
+  "source_tokens": 45090
+ },
+ {
+  "index": 37,
+  "id": "66fab090bb02136c067c74e7",
+  "bucket": "16k",
+  "target_tokens": 16384,
+  "context_tokens": 16384,
+  "source_tokens": 55847
+ },
+ {
+  "index": 38,
+  "id": "66f95c18bb02136c067c52e1",
+  "bucket": "16k",
+  "target_tokens": 16384,
+  "context_tokens": 16384,
+  "source_tokens": 35994
+ },
+ {
+  "index": 39,
+  "id": "66ed3ae5821e116aacb1f729",
+  "bucket": "16k",
+  "target_tokens": 16384,
+  "context_tokens": 16384,
+  "source_tokens": 33321
+ },
+ {
+  "index": 40,
+  "id": "66f3e473821e116aacb2fa73",
+  "bucket": "32k",
+  "target_tokens": 32768,
+  "context_tokens": 32768,
+  "source_tokens": 46091
+ },
+ {
+  "index": 41,
+  "id": "66f59d31821e116aacb340f6",
+  "bucket": "32k",
+  "target_tokens": 32768,
+  "context_tokens": 32768,
+  "source_tokens": 65619
+ },
+ {
+  "index": 42,
+  "id": "66f53f2b821e116aacb3335a",
+  "bucket": "32k",
+  "target_tokens": 32768,
+  "context_tokens": 32768,
+  "source_tokens": 41442
+ },
+ {
+  "index": 43,
+  "id": "66f118e1821e116aacb26b79",
+  "bucket": "32k",
+  "target_tokens": 32768,
+  "context_tokens": 32768,
+  "source_tokens": 63616
+ },
+ {
+  "index": 44,
+  "id": "66f6909bbb02136c067c2380",
+  "bucket": "32k",
+  "target_tokens": 32768,
+  "context_tokens": 32768,
+  "source_tokens": 42813
+ },
+ {
+  "index": 45,
+  "id": "66f36490821e116aacb2cc22",
+  "bucket": "32k",
+  "target_tokens": 32768,
+  "context_tokens": 32768,
+  "source_tokens": 38285
+ },
+ {
+  "index": 46,
+  "id": "66ec052a5a08c7b9b35e29c7",
+  "bucket": "32k",
+  "target_tokens": 32768,
+  "context_tokens": 32768,
+  "source_tokens": 35160
+ },
+ {
+  "index": 47,
+  "id": "66f590fa821e116aacb33f35",
+  "bucket": "32k",
+  "target_tokens": 32768,
+  "context_tokens": 32768,
+  "source_tokens": 71634
+ },
+ {
+  "index": 48,
+  "id": "66f97d7fbb02136c067c56b2",
+  "bucket": "32k",
+  "target_tokens": 32768,
+  "context_tokens": 32768,
+  "source_tokens": 54323
+ },
+ {
+  "index": 49,
+  "id": "6719b96abb02136c067d4358",
+  "bucket": "32k",
+  "target_tokens": 32768,
+  "context_tokens": 32768,
+  "source_tokens": 39519
+ }
+]
