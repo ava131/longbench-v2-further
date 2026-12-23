@@ -4,13 +4,14 @@ from collections import Counter
 from tokenizers import Tokenizer
 BASE=os.path.dirname(os.path.abspath(__file__))
 TOK=os.environ.get('QWEN38_TOKENIZER','/tmp/qwen38_27b/tokenizer.json')
+exp={'2k':2048,'4k':4096,'8k':8192,'16k':16384,'32k':32768,'40k':40960,'56k':57344,'64k':65536}
+cnt={'2k':10,'4k':10,'8k':10,'16k':10,'32k':10,'40k':5,'56k':5,'64k':5}
 def main():
     v2=[json.loads(l) for l in open(os.path.join(BASE,'mixed_length_v2.jsonl'),encoding='utf-8')]
     gsm=[json.loads(l) for l in open(os.path.join(BASE,'mixed_length_gsm8k.jsonl'),encoding='utf-8')]
-    exp={'2k':2048,'4k':4096,'8k':8192,'16k':16384,'32k':32768}
-    assert len(v2)==len(gsm)==50
-    assert len({r['_id'] for r in v2})==50
-    c=Counter(r['bucket'] for r in v2); assert all(c[k]==10 for k in exp),(c)
+    assert len(v2)==len(gsm)==65
+    assert len({r['_id'] for r in v2})==65
+    c=Counter(r['bucket'] for r in v2); assert all(c[k]==v for k,v in cnt.items()),(c)
     tok=Tokenizer.from_file(TOK) if os.path.exists(TOK) else None
     for r in v2:
         assert r['_tokens']==exp[r['bucket']]
